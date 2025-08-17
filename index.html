@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Data</title>
+  </head>
+  <body>
+    <form>
+      <fieldset style="background-color: aqua">
+        <legend style="background-color: rgb(243, 180, 98); color: white">
+          Personal Data
+        </legend>
+        <fieldset style="background-color: cornsilk">
+          <legend style="background-color: rgb(243, 180, 98); color: white">
+            <br />
+            Your Name
+            <br />
+            <br />
+          </legend>
+          <table>
+            <tr>
+              <br />
+              <td><label for="fname">First Name</label></td>
+              <td>:</td>
+              <td>
+                <input
+                  id="fname"
+                  required
+                  readonly
+                  value="shorouk"
+                  type="text"
+                  name="fName"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="">Second Name</label></td>
+              <td>:</td>
+              <td><input required value="ezzat" type="text" name="LName" /></td>
+            </tr>
+          </table>
+        </fieldset>
+        <br />
+        <br />
+        <table>
+          <tr>
+            <td><label for="">Your Phone</label></td>
+            <td>:</td>
+            <td>
+              <input
+                placeholder="enter ur phone"
+                required
+                type="tel"
+                name="phone"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">E-mail</label></td>
+            <td>:</td>
+            <td>
+              <input
+                required
+                type="email"
+                placeholder="shorouk@gmail.com"
+                name="Email"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Password</label></td>
+            <td>:</td>
+            <td>
+              <input
+                placeholder="enter ur password"
+                required
+                type="password"
+                name="password"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Re-Password</label></td>
+            <td>:</td>
+            <td>
+              <input
+                placeholder="rewrite ur password"
+                required
+                type="password"
+                name="Re-password"
+              />
+            </td>
+          </tr>
+        </table>
+        <br />
+        <label for="">Choose ur gender</label><br />
+        <input type="radio" name="gender" value="Male" />Male <br />
+        <input
+          type="radio"
+          name="gender"
+          value="Female"
+        />Female<br /><br /><br />
+        <input type="checkbox" value="student" name="student" />Student <br />
+        <input type="checkbox" value="Graduated" />Graduated<br /><br />
+        <select name="College" id="College">
+          <optgroup label="Cairo university">
+            <option value="Medicine">Medicine</option>
+            <option value="AI">AI</option>
+            <option value="Commerce">Ain Shams</option>
+          </optgroup>
+          <optgroup label="Ain Shams university">
+            <option value="Medicine">Medicine</option>
+            <option value="AI">AI</option>
+            <option value="Commerce">Commerce</option>
+          </optgroup></select
+        ><br />
+        <button style="background-color: black; color: aliceblue" type="submit">
+          SUBMIT
+        </button>
+        <br />
+        <br />
+        <br />
+      </fieldset>
+    </form>
+  </body>
+</html>
